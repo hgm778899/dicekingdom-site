@@ -87,6 +87,58 @@ li strong { color: var(--bone); font-weight: 600; }
 
 .privacy p { color: var(--bone-dim); margin: 0 0 10px; }
 
+/* Promo kit page */
+.links { list-style: none; padding: 0; }
+.links li { margin: 0 0 10px; }
+.links strong { color: var(--bone); }
+.hint {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(185, 177, 164, 0.72);
+}
+.shots a { display: block; }
+.shots a img { transition: transform 0.25s ease; }
+.shots a:hover img { transform: translateY(-2px); }
+figure.card { margin: 0; }
+figure.card img {
+  width: 100%;
+  max-width: 760px;
+  border-radius: 12px;
+  border: 1px solid var(--hairline);
+  display: block;
+  background: var(--ink-soft);
+}
+.copybox { position: relative; margin: 0 0 26px; }
+.copybox pre {
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  background: var(--ink-soft);
+  color: var(--bone-dim);
+  font: 14px/1.75 "PingFang SC", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.copybox button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: 1px solid rgba(200, 161, 90, 0.4);
+  background: transparent;
+  color: var(--brass);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.copybox button:hover { background: rgba(200, 161, 90, 0.12); }
+ul.faq { list-style: none; padding: 0; }
+ul.faq li { margin: 0 0 12px; }
+h3 { font-family: Georgia, "Songti SC", serif; font-weight: 500; font-size: 17px; margin: 26px 0 10px; color: var(--bone); }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: var(--brass); }
+
 /* Public beta call-to-action */
 .beta {
   display: grid;
@@ -139,7 +191,8 @@ footer p { margin: 0 0 6px; }
 
 @media (prefers-color-scheme: light) {
   body { background: #f6f2ea; color: #221f1b; }
-  .lede, li, .privacy p, .beta p, footer { color: #5d564c; }
-  h2, li strong { color: #221f1b; }
+  .lede, li, .privacy p, .beta p, .hint, footer { color: #5d564c; }
+  h2, li strong, h3 { color: #221f1b; }
   .shots img { background: #efe9dd; }
+  .copybox pre { background: #efe9dd; color: #5d564c; }
 }
